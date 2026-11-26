@@ -1,0 +1,291 @@
+.scene {
+  position: relative;
+  width: 100%;
+}
+
+.svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* ── interactive objects ───────────────────────────── */
+.spot {
+  cursor: pointer;
+  outline: none;
+}
+
+.ring {
+  stroke: var(--orange);
+  stroke-width: 3;
+  stroke-linejoin: round;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+  pointer-events: none;
+}
+
+.spot:hover .ring,
+.spot:focus-visible .ring {
+  opacity: 1;
+}
+
+.spot:hover .screenGlass,
+.spot:focus-visible .screenGlass {
+  filter: brightness(1.07) saturate(1.1);
+}
+
+.deco {
+  cursor: default;
+}
+
+/* window light: faint at rest, a warm halo at dusk */
+.halo {
+  opacity: calc(var(--sc-glow) * 0.3);
+  pointer-events: none;
+}
+
+.lampCone {
+  opacity: calc(var(--sc-glow) * 0.2);
+  pointer-events: none;
+}
+
+.screenGlass {
+  animation: flicker-on 1.4s 0.5s both;
+}
+
+.doorGlow {
+  opacity: calc(var(--sc-glow) * 0.65);
+  transition: opacity 0.35s ease;
+}
+
+.leaf {
+  transform-box: fill-box;
+  transform-origin: left center;
+  transition: transform 0.5s var(--ease-out);
+}
+
+.spot:hover .leaf,
+.spot:focus-visible .leaf {
+  transform: scaleX(0.42);
+}
+
+.spot:hover .doorGlow,
+.spot:focus-visible .doorGlow {
+  opacity: 0.95;
+}
+
+/* monitor: cycles through the five project sketches, 5s each */
+.slide {
+  opacity: 0;
+  animation: cycle 25s linear infinite both;
+}
+
+.slide:first-child {
+  opacity: 1;
+}
+
+/* ── ambient life ───────────────────────────────────── */
+.cloud {
+  animation: drift 48s ease-in-out infinite alternate;
+}
+
+.smoke {
+  opacity: 0;
+  animation: smoke 5s ease-out infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.steam {
+  opacity: 0;
+  animation: steam 3.2s ease-out infinite;
+}
+
+.star {
+  animation: twinkle 4s ease-in-out infinite;
+}
+
+.firefly {
+  animation: firefly 5s ease-in-out infinite;
+  opacity: 0;
+}
+
+/* ── hover label (HTML so type stays crisp and readable) ── */
+.tip {
+  position: absolute;
+  z-index: 5;
+  display: grid;
+  gap: 2px;
+  min-width: 140px;
+  max-width: 230px;
+  padding: 0.55rem 0.8rem 0.6rem;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--paper);
+  box-shadow: var(--lift-2);
+  pointer-events: none;
+  transform: translate(-50%, calc(-100% - 14px));
+  animation: tip-in 0.18s var(--ease-out) both;
+}
+
+.tip::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -5px;
+  width: 10px;
+  height: 10px;
+  background: var(--ink);
+  transform: translateX(-50%) rotate(45deg);
+  border-radius: 2px;
+}
+
+.tip strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.tip span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.4;
+  color: var(--paper-deep);
+}
+
+@keyframes tip-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, calc(-100% - 6px));
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, calc(-100% - 14px));
+  }
+}
+
+@keyframes drift {
+  from {
+    transform: translateX(-16px);
+  }
+  to {
+    transform: translateX(24px);
+  }
+}
+
+@keyframes smoke {
+  0% {
+    opacity: 0;
+    transform: translate(0, 6px) scale(0.5);
+  }
+  25% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(16px, -52px) scale(1.5);
+  }
+}
+
+@keyframes steam {
+  0% {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  30% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes flicker-on {
+  0% {
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.9;
+  }
+  16% {
+    opacity: 0.25;
+  }
+  26% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes cycle {
+  0% {
+    opacity: 0;
+  }
+  2% {
+    opacity: 1;
+  }
+  18% {
+    opacity: 1;
+  }
+  20% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes firefly {
+  0%,
+  100% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  40% {
+    opacity: 0.95;
+  }
+  70% {
+    opacity: 0.2;
+    transform: translate(10px, -14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slide {
+    animation: none;
+  }
+  .cloud,
+  .smoke,
+  .steam,
+  .star,
+  .firefly {
+    animation: none;
+  }
+  .smoke,
+  .steam,
+  .firefly {
+    opacity: 0;
+  }
+  .star {
+    opacity: 0.8;
+  }
+  .screenGlass {
+    animation: none;
+    opacity: 1;
+  }
+  .tip {
+    animation: none;
+  }
+}

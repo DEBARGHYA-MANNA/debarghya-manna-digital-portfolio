@@ -1,0 +1,207 @@
+.head {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: clamp(2.4rem, 5vw, 4rem);
+}
+
+.title {
+  font-size: clamp(2.9rem, 4.8vw + 1rem, 5.6rem);
+  line-height: 0.95;
+}
+.title em {
+  color: var(--leaf);
+}
+
+.sub {
+  max-width: 34rem;
+  margin-top: 0.8rem;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+
+/* the cabinet frame */
+.cabinet {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.2rem;
+}
+
+@media (min-width: 900px) {
+  .cabinet {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: clamp(1.4rem, 3vw, 2.6rem);
+    align-items: start;
+  }
+}
+
+.drawers {
+  display: grid;
+  gap: 0.65rem;
+  padding: clamp(0.8rem, 2vw, 1.1rem);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--r-l);
+  background: var(--ink);
+  box-shadow: 7px 8px 0 rgb(28 35 31 / 0.14);
+}
+
+.slot {
+  display: grid;
+}
+
+.drawer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  min-height: 4.1rem;
+  padding: 0.6rem 3.6rem 0.6rem 0.8rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 10px;
+  background: var(--paper-hi);
+  color: var(--ink);
+  text-align: left;
+  transition: transform 0.45s var(--ease-spring), background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.drawer:hover {
+  background: var(--paper);
+}
+
+/* an open drawer slides toward you */
+.on {
+  background: var(--leaf-pale);
+  transform: translateX(10px);
+  box-shadow: -8px 0 0 var(--leaf);
+}
+.on:hover {
+  background: var(--leaf-pale);
+}
+
+/* the little label-holder card */
+.label {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.38rem 0.85rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: var(--paper);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.1;
+}
+
+.labelIdx {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  color: var(--orange-ink);
+}
+
+.count {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-mute);
+}
+
+.handle {
+  position: absolute;
+  right: 0.9rem;
+  top: 50%;
+  width: 1.7rem;
+  height: 0.55rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper-deep);
+  transform: translateY(-50%);
+  transition: background-color 0.25s ease, width 0.3s var(--ease-out);
+}
+.drawer:hover .handle {
+  width: 2.1rem;
+}
+.on .handle {
+  background: var(--orange);
+}
+
+/* the open tray */
+.trayWrap {
+  position: sticky;
+  top: calc(var(--nav-h) + 1.5rem);
+}
+
+.tray {
+  padding: clamp(1.1rem, 2.5vw, 1.8rem);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--r-l);
+  background: var(--paper-hi);
+}
+
+.trayHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--ink-line-strong);
+}
+.trayTitle {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  line-height: 1;
+}
+.trayBlurb {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-mute);
+}
+
+.parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 0.7rem;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.part {
+  display: grid;
+  gap: 0.35rem;
+  align-content: start;
+  padding: 0.9rem 1rem 1rem;
+  border: 1.5px dashed var(--ink-line-strong);
+  border-radius: 10px;
+  background: var(--paper);
+  transition: border-color 0.2s ease, transform 0.3s var(--ease-out), background-color 0.2s ease;
+}
+.part:hover {
+  border-style: solid;
+  border-color: var(--ink);
+  background: var(--paper-hi);
+  transform: translateY(-3px);
+}
+.part strong {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.05;
+}
+.part span {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 899px) {
+  .tray {
+    margin: 0.5rem 0 0.3rem;
+    border-radius: 12px;
+  }
+  .on {
+    transform: none;
+    box-shadow: inset 6px 0 0 var(--leaf);
+  }
+  .count {
+    display: none;
+  }
+}

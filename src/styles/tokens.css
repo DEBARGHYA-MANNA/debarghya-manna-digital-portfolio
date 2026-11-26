@@ -1,0 +1,179 @@
+/* ──────────────────────────────────────────────────────────────
+   DESIGN TOKENS — the whole colour system lives here.
+   Palette: warm paper · deep ink · botanical green · muted sky ·
+   a small amount of burnt orange.
+   The illustration reads its own --sc-* scene tokens (below), which
+   the "dusk" mood overrides so one SVG can live in day and night.
+   ────────────────────────────────────────────────────────────── */
+
+:root {
+  /* paper */
+  --paper: #f4ecdb;
+  --paper-hi: #fbf6ea;
+  --paper-lo: #ebe1ca;
+  --paper-deep: #dccfb1;
+
+  /* ink */
+  --ink: #1c231f;
+  --ink-soft: #3b463f;
+  --ink-mute: #566159;
+  --ink-line: rgb(28 35 31 / 0.14);
+  --ink-line-strong: rgb(28 35 31 / 0.3);
+
+  /* botanical */
+  --leaf: #3f6e4d;
+  --leaf-deep: #27483a;
+  --leaf-mid: #5b8c5a;
+  --leaf-soft: #9dbf86;
+  --leaf-pale: #d3e0bb;
+
+  /* sky */
+  --sky: #a9c5d6;
+  --sky-soft: #d2e2ea;
+  --sky-deep: #6d97b3;
+
+  /* burnt orange (use sparingly) */
+  --orange: #c4572a;
+  --orange-ink: #a3441c; /* AA-safe for small text on paper */
+  --orange-soft: #e58f5c;
+  --orange-pale: #f3cdb0;
+
+  /* type */
+  --font-display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* layout */
+  --gutter: clamp(1.25rem, 4.2vw, 3.5rem);
+  --container: 1240px;
+  --section-y: clamp(4.5rem, 7.5vw, 7.5rem);
+  --nav-h: 68px;
+
+  /* shape */
+  --r-s: 6px;
+  --r-m: 12px;
+  --r-l: 22px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.5, 1);
+
+  /* elevation — always ink-tinted, never grey */
+  --lift-1: 0 1px 0 rgb(28 35 31 / 0.08), 0 10px 24px -14px rgb(28 35 31 / 0.35);
+  --lift-2: 0 1px 0 rgb(28 35 31 / 0.1), 0 24px 50px -22px rgb(28 35 31 / 0.5);
+}
+
+/* ────────────── Scene tokens: DAY ────────────── */
+.scene-day,
+:root {
+  --sc-ink: #1c231f;
+  --sc-shadow: rgb(28 35 31 / 0.17);
+
+  --sc-grass-a: #94b977;
+  --sc-grass-b: #88b06c;
+  --sc-grass-edge: #5f8d4f;
+  --sc-grass-dark: #4d7a45;
+
+  --sc-soil-l: #46544a;
+  --sc-soil-r: #333f37;
+  --sc-soil-line: #5d6c60;
+  --sc-plinth-l: #2f3b33;
+  --sc-plinth-r: #222c26;
+  --sc-stone-a: #6c7b70;
+
+  --sc-wall-l: #f3e9d1;
+  --sc-wall-r: #dccfb0;
+  --sc-wall-top: #fbf4e3;
+  --sc-timber-l: #96734f;
+  --sc-timber-r: #74583c;
+  --sc-timber-top: #b08a61;
+
+  --sc-roof-l: #46795e;
+  --sc-roof-r: #2c5140;
+  --sc-roof-d: #1f3c30;
+  --sc-roof-hi: #6da182;
+
+  --sc-stone-l: #c6d0d2;
+  --sc-stone-r: #a2b0b5;
+  --sc-stone-top: #dde4e3;
+
+  --sc-door-l: #c4572a;
+  --sc-door-r: #9c4220;
+  --sc-door-panel: #d9763f;
+
+  --sc-glass: #b9d3e2;
+  --sc-glass-line: #f6f2e6;
+
+  --sc-leaf-h: #b6d28b;
+  --sc-leaf-l: #7fae6a;
+  --sc-leaf-m: #4f8559;
+  --sc-leaf-d: #2f5b45;
+
+  --sc-sign: #f6eed9;
+  --sc-sky-fill: #d2e2ea;
+  --sc-cloud: #fbf7ee;
+  --sc-sun: #e58f5c;
+  --sc-sun-ring: #c4572a;
+  --sc-water: #a9c5d6;
+  --sc-water-hi: #d6e6ee;
+
+  --sc-glow: 0;
+  --sc-lamp: #f3cdb0;
+}
+
+/* ────────────── Scene tokens: DUSK ────────────── */
+.scene-dusk {
+  --sc-ink: #0e1512;
+  --sc-shadow: rgb(8 14 12 / 0.34);
+
+  --sc-grass-a: #39604a;
+  --sc-grass-b: #335843;
+  --sc-grass-edge: #264a38;
+  --sc-grass-dark: #1f3f30;
+
+  --sc-soil-l: #2c3a33;
+  --sc-soil-r: #202b25;
+  --sc-soil-line: #3a4a41;
+  --sc-plinth-l: #1d2823;
+  --sc-plinth-r: #141c18;
+  --sc-stone-a: #4a5a50;
+
+  --sc-wall-l: #8f9aa6;
+  --sc-wall-r: #6b7684;
+  --sc-wall-top: #a8b2bb;
+  --sc-timber-l: #6a5442;
+  --sc-timber-r: #4e3e31;
+  --sc-timber-top: #7e6650;
+
+  --sc-roof-l: #2d5648;
+  --sc-roof-r: #1d3b31;
+  --sc-roof-d: #142a23;
+  --sc-roof-hi: #437a65;
+
+  --sc-stone-l: #7f8c92;
+  --sc-stone-r: #5f6c73;
+  --sc-stone-top: #96a3a8;
+
+  --sc-door-l: #b4502a;
+  --sc-door-r: #8a3c1f;
+  --sc-door-panel: #c96a3a;
+
+  --sc-glass: #e9c28a;
+  --sc-glass-line: #f6e7c8;
+
+  --sc-leaf-h: #5f9068;
+  --sc-leaf-l: #3f7556;
+  --sc-leaf-m: #2f5d47;
+  --sc-leaf-d: #1f4132;
+
+  --sc-sign: #d9cdb2;
+  --sc-sky-fill: #1c231f;
+  --sc-cloud: #46555f;
+  --sc-sun: #f4ecdb;
+  --sc-sun-ring: #d2e2ea;
+  --sc-water: #3f6a82;
+  --sc-water-hi: #6d97b3;
+
+  --sc-glow: 1;
+  --sc-lamp: #f3cdb0;
+}

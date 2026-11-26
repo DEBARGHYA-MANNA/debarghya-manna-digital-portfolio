@@ -1,0 +1,94 @@
+.folio {
+  border-top: 2px solid var(--ink);
+  background: var(--paper-hi);
+  margin-top: clamp(3rem, 6vw, 5rem);
+}
+
+.inner {
+  display: grid;
+  gap: 0.4rem;
+  padding-block: clamp(2rem, 5vw, 3.4rem);
+}
+
+.meta {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--orange-ink);
+  letter-spacing: 0.04em;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  text-decoration: none;
+  color: var(--ink);
+  padding-block: 0.2rem;
+}
+
+.label {
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  transition: transform 0.4s var(--ease-out), color 0.3s ease;
+}
+
+.arrow {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: clamp(3rem, 6vw, 4.4rem);
+  height: clamp(3rem, 6vw, 4.4rem);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  transition: transform 0.4s var(--ease-spring), background-color 0.3s ease, color 0.3s ease;
+}
+
+.link:hover .label {
+  transform: translateX(clamp(0.4rem, 1.5vw, 1.4rem));
+  color: var(--leaf);
+}
+
+.link:hover .arrow {
+  transform: rotate(-45deg) scale(1.06);
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--paper-hi);
+}
+
+.note {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-mute);
+}
+
+/* dark pages: the blueprints and the doorstep */
+.ink {
+  background: var(--ink);
+  border-top-color: var(--paper);
+}
+.ink .label {
+  color: var(--paper);
+}
+.ink .link:hover .label {
+  color: var(--orange-soft);
+}
+.ink .arrow {
+  background: transparent;
+  border-color: var(--paper);
+  color: var(--paper);
+}
+.ink .note {
+  color: var(--paper-deep);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .label,
+  .arrow {
+    transition: none;
+  }
+}

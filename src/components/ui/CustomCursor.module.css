@@ -1,0 +1,58 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 400;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.cursor::before {
+  content: "";
+  position: absolute;
+  left: -13px;
+  top: -13px;
+  width: 26px;
+  height: 26px;
+  border: 1.5px solid var(--orange);
+  border-radius: 50%;
+  background: transparent;
+  mix-blend-mode: normal;
+  transition: width 0.3s var(--ease-out), height 0.3s var(--ease-out), left 0.3s var(--ease-out), top 0.3s var(--ease-out),
+    background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.cursor span {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%) scale(0.6);
+  opacity: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--paper-hi);
+  white-space: nowrap;
+  transition: opacity 0.2s ease, transform 0.3s var(--ease-out);
+}
+
+.label::before {
+  left: -34px;
+  top: -34px;
+  width: 68px;
+  height: 68px;
+  background: var(--orange);
+  border-color: var(--orange);
+}
+
+.label span {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.pressed::before {
+  transform: scale(0.85);
+}

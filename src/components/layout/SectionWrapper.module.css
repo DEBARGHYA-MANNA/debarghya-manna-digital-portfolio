@@ -1,0 +1,18 @@
+.section {
+  position: relative;
+  padding-block: var(--section-y);
+}
+
+.paper {
+  background: transparent;
+}
+
+.lo {
+  background: var(--paper-lo);
+  border-block: 1.5px solid var(--ink);
+}
+
+.ink {
+  background: var(--ink);
+  color: var(--paper);
+}

@@ -1,0 +1,70 @@
+.head {
+  display: grid;
+  gap: 1.2rem;
+  margin-bottom: clamp(3rem, 6vw, 5.5rem);
+}
+
+.title {
+  font-size: clamp(2.9rem, 5.4vw + 1rem, 6rem);
+  line-height: 0.95;
+  max-width: 14ch;
+}
+
+.title em {
+  color: var(--leaf);
+}
+
+.note {
+  max-width: 40rem;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+
+.note strong {
+  color: var(--ink);
+  font-weight: 600;
+  background: linear-gradient(transparent 62%, var(--orange-pale) 62%);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(3.5rem, 7vw, 6.5rem) clamp(1.5rem, 3vw, 3rem);
+}
+
+@media (min-width: 981px) {
+  .grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: start;
+  }
+  .cell_vmeetio {
+    grid-column: 1 / -1;
+  }
+  .cell_arbee {
+    grid-column: 1 / span 5;
+  }
+  .cell_rbac {
+    grid-column: 6 / -1;
+    margin-top: clamp(3rem, 7vw, 6rem);
+  }
+  .cell_recruitify {
+    grid-column: 1 / span 7;
+  }
+  .cell_bookmystall {
+    grid-column: 8 / -1;
+    margin-top: clamp(2rem, 8vw, 7rem);
+  }
+  .cell_khaati {
+    grid-column: 1 / -1;
+  }
+  .cell_homeo-storage {
+    grid-column: 1 / span 5;
+  }
+  .cell_payflow {
+    grid-column: 6 / -1;
+    margin-top: clamp(3rem, 7vw, 6rem);
+  }
+  .cell_finova {
+    grid-column: 1 / span 8;
+  }
+}

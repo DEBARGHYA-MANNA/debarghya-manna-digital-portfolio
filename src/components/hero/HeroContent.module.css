@@ -1,0 +1,260 @@
+.hero {
+  position: relative;
+  padding-top: calc(var(--nav-h) + clamp(0.5rem, 2.5vw, 2rem));
+  padding-bottom: clamp(3.5rem, 7vw, 6rem);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas:
+    "head stage"
+    "body stage";
+  column-gap: clamp(1rem, 3vw, 3rem);
+  align-items: center;
+}
+
+.head {
+  grid-area: head;
+  align-self: end;
+  padding-bottom: 1.6rem;
+}
+
+.body {
+  grid-area: body;
+  align-self: start;
+  display: grid;
+  gap: 1.6rem;
+  justify-items: start;
+}
+
+.stage {
+  grid-area: stage;
+  position: relative;
+  margin: 0 calc(var(--gutter) * -0.5) 0 0;
+  align-self: center;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-mute);
+  letter-spacing: 0.02em;
+}
+
+.kicker svg {
+  color: var(--orange);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(4.2rem, 6.4vw + 1.5rem, 7.2rem);
+  line-height: 0.9;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+
+.title em,
+.title span[style*="italic"] {
+  color: var(--leaf);
+}
+
+.role {
+  margin-top: 1.4rem;
+  font-size: clamp(1.05rem, 0.5vw + 0.95rem, 1.3rem);
+  font-weight: 500;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+
+.slash {
+  display: inline-block;
+  margin-inline: 0.35em;
+  color: var(--orange);
+  font-weight: 400;
+}
+
+.roleLine {
+  white-space: nowrap;
+}
+
+.intro {
+  max-width: 34rem;
+  font-size: clamp(1.02rem, 0.3vw + 0.98rem, 1.15rem);
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.8rem;
+  margin: 0.2rem 0 0;
+  padding: 1.1rem 0 0;
+  border-top: 1px solid var(--ink-line);
+  width: 100%;
+  max-width: 34rem;
+}
+
+.facts li {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.facts strong {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.facts span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-mute);
+}
+
+.avail {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  max-width: 34rem;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.avail strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin-top: 0.45em;
+  border-radius: 50%;
+  background: var(--leaf);
+  animation: pulse 2.6s ease-out infinite;
+}
+
+.caption {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin: 0.4rem 0.5rem 0 clamp(0.5rem, 4vw, 3rem);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.5;
+  color: var(--ink-mute);
+}
+
+.fig {
+  flex: none;
+  padding: 0.1rem 0.5rem;
+  border: 1px solid var(--ink-line-strong);
+  border-radius: 999px;
+  color: var(--ink);
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgb(63 110 77 / 0.5);
+  }
+  70%,
+  100% {
+    box-shadow: 0 0 0 8px rgb(63 110 77 / 0);
+  }
+}
+
+/* ── tablet & mobile: head, then the world, then the details ── */
+@media (max-width: 980px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "head"
+      "stage"
+      "body";
+    row-gap: 0.5rem;
+  }
+  .head {
+    padding-bottom: 0;
+  }
+  .stage {
+    margin: 0 auto;
+    width: min(100%, 640px);
+  }
+  .caption {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding-top: calc(var(--nav-h) + 0.25rem);
+  }
+  .stage {
+    /* let the island bleed a little past the gutters for a bigger, more legible scene */
+    width: calc(100% + var(--gutter) * 1.4);
+    margin-inline: calc(var(--gutter) * -0.7);
+    max-width: none;
+  }
+  .caption {
+    margin-inline: calc(var(--gutter) * 0.7);
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+  .actions > * {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+  .facts {
+    gap: 0.9rem 1.2rem;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  }
+  .facts strong {
+    font-size: 1.25rem;
+  }
+}
+
+/* very small phones: stacked role lockup, facts as a tidy 2-column grid */
+@media (max-width: 480px) {
+  .roleLine {
+    display: block;
+  }
+  .slash {
+    display: none;
+  }
+  .facts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.2rem;
+  }
+  .facts li:last-child {
+    grid-column: 1 / -1;
+  }
+  .facts strong {
+    font-size: 1.4rem;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot {
+    animation: none;
+  }
+}
