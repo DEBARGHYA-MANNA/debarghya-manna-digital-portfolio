@@ -8,7 +8,7 @@ export const buildNotes = [
     n: "01",
     topic: "State management",
     title: "Say the rule once, read it everywhere",
-    text: "In a multi-level admin system the same question — may this role do that? — comes up on every screen. I keep permissions as data in one place and expose a hook and a wrapper, so components ask instead of deciding.",
+    text: "In a multi-level admin system the same question — may this role do that? — comes up on every screen. I keep permissions as data in one place and expose a hook and a wrapper, so components ask the question instead of answering it themselves.",
     file: "permissions.js",
     code: `// one source of truth
 const PERMISSIONS = {
@@ -32,7 +32,7 @@ export function useCan() {
     n: "02",
     topic: "Real-time workflows",
     title: "Subscribe like you mean to unsubscribe",
-    text: "Live features leak when listeners outlive the screen. I wrap every subscription in an effect that cleans up after itself, and keep server events separate from the UI state they update.",
+    text: "Live features leak when listeners outlive the screen they belong to. I wrap every subscription in an effect that cleans up after itself, and keep server events separate from the UI state they update.",
     file: "useRoomEvents.js",
     code: `useEffect(() => {
   const onJoin  = (user) => dispatch(participantJoined(user));

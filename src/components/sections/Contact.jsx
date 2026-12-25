@@ -46,8 +46,8 @@ export default function Contact() {
           </SectionLabel>
           <AnimatedText as="h1" id="contact-title" className={styles.title} lines={["Let's build", "something", "*worth using.*"]} />
           <Reveal as="p" className={styles.lead} delay={0.1}>
-            The lights are on. If you have an interface that needs building, a product that needs another pair of careful hands, or just a question about
-            how something here was made, say hello.
+            The lights are on. Got an interface that needs building, a product that needs another pair of careful hands, or a question about how
+            something here was made? Say hello.
           </Reveal>
 
           <Reveal className={styles.mail} delay={0.15}>
@@ -102,7 +102,7 @@ export default function Contact() {
               </p>
             )}
             {/* <DraftNote className={styles.draft}>
-              One thing left: add your résumé PDF to /public as Debarghya-Manna-Resume.pdf. Everything else here is live.
+              One thing left: drop your résumé PDF into public/assets/resume/ as Debarghya-Manna-Resume.pdf. Everything else here is live.
             </DraftNote> */}
           </Reveal>
         </div>

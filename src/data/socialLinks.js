@@ -1,5 +1,5 @@
-// Contact points. Only the résumé is still a placeholder: drop your PDF into /public
-// under the same file name and set placeholder: false.
+// Contact points. The résumé is your own file — drop it into public/assets/resume/
+// under the same file name and set placeholder: false. Nothing is generated.
 
 export const contact = {
   email: {
@@ -23,8 +23,8 @@ export const contact = {
   resume: {
     label: "Résumé",
     value: "PDF · one page",
-    // Served from /public. Swap the file for your real résumé, keeping the name.
-    href: "/Debarghya-Manna-Resume.pdf",
+    // Your own file, dropped into public/assets/resume/. Nothing is generated.
+    href: "/assets/resume/Debarghya-Manna-Resume.pdf",
     filename: "Debarghya-Manna-Resume.pdf",
     placeholder: true,
   },

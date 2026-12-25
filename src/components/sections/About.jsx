@@ -95,20 +95,21 @@ export default function About() {
 
         <div className={styles.copy}>
           <Reveal as="p" className={styles.lead}>
-            I care about the part of a product people actually touch. A good interface carries a lot of rules, roles and edge cases, and makes the user feel none of them.
+            I care about the part of a product people actually touch. A good interface carries rules, roles and edge cases, and makes the user feel none of
+            them.
           </Reveal>
           <Reveal as="p" delay={0.05}>
-            Most of my time so far has gone into business-oriented products: an admin system with layered permissions, a recruitment platform, a boutique
-            storefront, a dairy shop, a payments app and a storage tool. That kind of work taught me to love the unglamorous parts, like forms that
-            forgive, tables that stay readable and states that explain themselves.
+            Most of my time so far has gone into business products: a financial dashboard, a payments app, a storage tool, a dairy storefront, a meeting
+            room, a stall-booking marketplace, a recruitment platform and a permission-aware admin system. That kind of work taught me to love the
+            unglamorous parts — forms that forgive, tables that stay readable, states that explain themselves.
           </Reveal>
           <Reveal as="p" delay={0.05}>
-            The rest of my attention goes to interaction: real-time meetings, live state, small motions that confirm an action without getting in its way.
-            I like the moment a messy workflow turns into a screen that simply makes sense.
+            The rest goes to interaction: real-time meetings, live state, small motions that confirm an action without getting in its way. I like the
+            moment a messy workflow becomes a screen that simply makes sense.
           </Reveal>
           <Reveal as="p" delay={0.05}>
-            I'm happiest working close to the people around the code. I raise trade-offs early, ask before assuming, and try to leave every component
-            readable for whoever opens it next.
+            I'm happiest close to the people around the code. I raise trade-offs early, ask before assuming, and try to leave every component readable
+            for whoever opens it next.
           </Reveal>
 
           <div className={styles.principles}>
