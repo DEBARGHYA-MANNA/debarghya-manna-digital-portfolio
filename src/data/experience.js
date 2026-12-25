@@ -15,11 +15,11 @@ export const experience = [
     location: "Kolkata, India",
     placeholder: false,
     summary:
-      "Building React interfaces for production applications: screens that carry real business rules and have to stay clear while they do it.",
+      "Building React interfaces for production applications — screens that carry real business rules and stay clear while they do it.",
     responsibilities: [
-      "Develop and maintain React.js features across application screens.",
+      "Develop and maintain React.js features across the application's screens.",
       "Turn requirements and edge cases into interfaces people can work through without help.",
-      "Integrate frontend work with backend APIs, including loading, empty and error states.",
+      "Integrate frontend work with backend APIs, including the loading, empty and error states in between.",
       "Review interface details with the team before work ships.",
     ],
     contributions: [
@@ -41,7 +41,7 @@ export const experience = [
       "Full-time React.js development on client-facing web products, from first screen to shipped feature.",
     responsibilities: [
       "Build responsive React.js interfaces for client projects.",
-      "Develop reusable components and keep styling consistent across screens.",
+      "Develop reusable components and keep styling consistent from screen to screen.",
       "Connect interfaces to APIs and handle the states in between requests.",
       "Work with the team to shape features and adjust them through review.",
     ],
@@ -67,7 +67,7 @@ export const experience = [
     responsibilities: [
       "Build and fix interface screens under supervision.",
       "Translate designs into responsive HTML, CSS and JavaScript.",
-      "Learn the team's component patterns and code review habits.",
+      "Learn the team's component patterns and code-review habits.",
     ],
     contributions: [{ label: "First production React work", project: "VMeetio" }],
     stack: ["HTML", "CSS", "JavaScript", "React.js", "Git"],

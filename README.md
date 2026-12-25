@@ -30,7 +30,7 @@ without needing a server. Each page has exactly one `h1`, and a **folio band** h
 next page, so the site still reads as one connected place.
 
 ## Live now
-- Email, LinkedIn and GitHub are real (`src/data/socialLinks.js`).
+- Email, LinkedIn and GitHub are real (`src/data/socialLinks.js`). The résumé link points at `public/assets/resume/` — drop your file there.
 - Nine projects with interface sketches (`src/data/projects.js`).
 - Three experience entries: Webhibe Technologies (current), Netfotech Solutions ×2.
 
@@ -41,7 +41,7 @@ next page, so the site still reads as one connected place.
 | **Stack lists** for Homeo Storage, PayFlow and Finova (shown as "stack · to be confirmed") | `src/data/projects.js` |
 | **Screenshots** — previews are interface sketches drawn from each project's scope | `src/data/projects.js` |
 | **GitHub links**, and demo links for the original five projects | `src/data/projects.js` (`links`) |
-| **Résumé PDF** — replace `public/Debarghya-Manna-Resume.pdf`, keep the file name | `public/` |
+| **Résumé PDF** — drop your own file into `public/assets/resume/` as `Debarghya-Manna-Resume.pdf` (nothing is generated) | `public/assets/resume/` |
 | Review the wording of the responsibilities in the logbook | `src/data/experience.js` |
 | Hide the orange "to confirm" notes | `src/data/site.js` → `showDraftNotes: false` |
 | Availability line (currently "Open to conversations") | `src/data/site.js` → `availability` |

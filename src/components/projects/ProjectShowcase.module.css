@@ -37,34 +37,34 @@
     grid-template-columns: repeat(12, minmax(0, 1fr));
     align-items: start;
   }
-  .cell_vmeetio {
-    grid-column: 1 / -1;
-  }
-  .cell_arbee {
-    grid-column: 1 / span 5;
-  }
-  .cell_rbac {
-    grid-column: 6 / -1;
-    margin-top: clamp(3rem, 7vw, 6rem);
-  }
-  .cell_recruitify {
-    grid-column: 1 / span 7;
-  }
-  .cell_bookmystall {
-    grid-column: 8 / -1;
-    margin-top: clamp(2rem, 8vw, 7rem);
-  }
-  .cell_khaati {
-    grid-column: 1 / -1;
-  }
-  .cell_homeo-storage {
-    grid-column: 1 / span 5;
+  .cell_finova {
+    grid-column: 1 / span 8;
   }
   .cell_payflow {
     grid-column: 6 / -1;
     margin-top: clamp(3rem, 7vw, 6rem);
   }
-  .cell_finova {
-    grid-column: 1 / span 8;
+  .cell_homeo-storage {
+    grid-column: 1 / span 5;
+  }
+  .cell_khaati {
+    grid-column: 1 / -1;
+  }
+  .cell_vmeetio {
+    grid-column: 1 / -1;
+  }
+  .cell_bookmystall {
+    grid-column: 1 / span 5;
+  }
+  .cell_recruitify {
+    grid-column: 6 / -1;
+    margin-top: clamp(3rem, 7vw, 6rem);
+  }
+  .cell_rbac {
+    grid-column: 1 / span 7;
+  }
+  .cell_arbee {
+    grid-column: 8 / -1;
+    margin-top: clamp(2rem, 8vw, 7rem);
   }
 }

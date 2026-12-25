@@ -12,7 +12,7 @@ import Button from "../components/ui/Button.jsx";
 import PageFolio from "../components/layout/PageFolio.jsx";
 import styles from "./Home.module.css";
 
-const FEATURED = ["vmeetio", "khaati", "finova"];
+const FEATURED = ["finova", "payflow", "homeo-storage"];
 
 const CAPABILITIES = [
   {
