@@ -50,7 +50,7 @@ export const experience = [
       { label: "Storefront interface", project: "Arbee Boutique" },
       { label: "Permission-aware admin UI", project: "RBAC Admin System" },
       { label: "Recruitment pipeline UI", project: "Recruitify" },
-      { label: "Booking & marketplace flows", project: "BookMyStall" },
+      { label: "Event booking & allotment flows", project: "BookMyEvent" },
     ],
     stack: ["React.js", "Redux Toolkit", "Tailwind CSS", "Material UI", "Socket.IO", "Node.js"],
   },

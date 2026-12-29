@@ -99,9 +99,9 @@ export default function About() {
             them.
           </Reveal>
           <Reveal as="p" delay={0.05}>
-            Most of my time so far has gone into business products: a financial dashboard, a payments app, a storage tool, a dairy storefront, a meeting
-            room, a stall-booking marketplace, a recruitment platform and a permission-aware admin system. That kind of work taught me to love the
-            unglamorous parts — forms that forgive, tables that stay readable, states that explain themselves.
+            My work spans financial dashboards, payments and storage tools, dairy and boutique storefronts, meeting rooms, event-stall booking,
+            recruitment, permission-aware admin and study-abroad discovery. That kind of work taught me to love the unglamorous parts — forms that
+            forgive, tables that stay readable, states that explain themselves.
           </Reveal>
           <Reveal as="p" delay={0.05}>
             The rest goes to interaction: real-time meetings, live state, small motions that confirm an action without getting in its way. I like the

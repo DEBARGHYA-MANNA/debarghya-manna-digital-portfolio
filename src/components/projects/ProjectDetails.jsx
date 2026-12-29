@@ -73,7 +73,7 @@ export default function ProjectDetails({ project, index, total, onClose, onStep 
       >
         <div className={styles.top}>
           <p className={styles.counter}>
-            Plate {project.plate} <span>/ 0{total}</span>
+            Plate {project.plate} <span>/ {String(total).padStart(2, "0")}</span>
           </p>
           <button ref={closeRef} type="button" className={styles.close} onClick={onClose} aria-label="Close case study">
             <Icon name="x" size={20} strokeWidth={2} />

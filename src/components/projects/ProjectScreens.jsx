@@ -2,8 +2,8 @@ import s from "./ProjectScreens.module.css";
 
 /*
   Interface sketches — original mini-UIs drawn for this portfolio.
-  They illustrate each product's real scope (meetings, storefront, role-based admin,
-  hiring pipeline, stall booking). They are NOT screenshots.
+  They illustrate each product's real scope (meetings, storefronts, role-based admin,
+  hiring, event stall booking and study-abroad discovery). They are NOT screenshots.
   All screens share one 320 × 225 coordinate space so they can be dropped into the
   monitor, the workshop windows, or a browser mockup.
 */
@@ -263,45 +263,49 @@ function Recruitify({ animate }) {
   );
 }
 
-/* ───────────────────────── BookMyStall ───────────────────────── */
-function Stall({ animate }) {
-  const booked = new Set(["0-1", "0-3", "1-0", "1-4", "2-2", "2-3"]);
-  const picked = "1-2";
+/* ───────────────────────── BookMyEvent ───────────────────────── */
+function BookMyEvent({ animate }) {
+  const allotted = new Set(["0-1", "0-3", "1-0", "1-4", "2-2", "2-3"]);
+  const preferred = "1-2";
   return (
     <g className={cls(animate)}>
       <rect width="320" height="225" fill="var(--paper)" />
       <rect width="320" height="30" fill="var(--paper-hi)" />
       <path d="M14 8 a6 6 0 0 1 12 0 c0 5 -6 10 -6 10 s-6 -5 -6 -10z" fill="var(--orange)" transform="translate(-1 3)" />
       <circle cx="19" cy="14" r="2" fill="var(--paper-hi)" />
-      <text x="32" y="19" fontSize="10.5" fill="var(--ink)" className={s.t}>BookMyStall</text>
-      <rect x="236" y="8" width="74" height="15" rx="7.5" fill="var(--paper-lo)" />
-      <text x="273" y="18.4" fontSize="7.4" textAnchor="middle" fill="var(--ink-soft)" className={s.m}>Hall A · Sat–Sun</text>
+      <text x="32" y="19" fontSize="10.5" fill="var(--ink)" className={s.t}>BookMyEvent</text>
+      <rect x="226" y="8" width="84" height="15" rx="7.5" fill="var(--paper-lo)" />
+      <text x="268" y="18.4" fontSize="7.4" textAnchor="middle" fill="var(--ink-soft)" className={s.m}>3 live events</text>
 
-      <rect x="12" y="42" width="204" height="170" rx="8" fill="var(--paper-lo)" stroke="var(--ink)" strokeOpacity="0.18" strokeDasharray="3 3" />
-      <text x="114" y="56" fontSize="7" textAnchor="middle" fill="var(--ink-mute)" className={s.m}>STAGE</text>
+      <text x="14" y="45" fontSize="10" fill="var(--ink)" className={s.serif}>Hooghly Beats Music Fest</text>
+      <text x="14" y="55" fontSize="6.8" fill="var(--ink-mute)" className={s.m}>Kolkata · Salt Lake</text>
+
+      <rect x="12" y="62" width="204" height="150" rx="8" fill="var(--paper-lo)" stroke="var(--ink)" strokeOpacity="0.18" strokeDasharray="3 3" />
+      <text x="114" y="75" fontSize="6.8" textAnchor="middle" fill="var(--ink-mute)" className={s.m}>EVENT GROUND</text>
+      <text x="114" y="87" fontSize="7" textAnchor="middle" fill="var(--ink-mute)" className={s.m}>STAGE</text>
       {[0, 1, 2].map((r) =>
         [0, 1, 2, 3, 4].map((c) => {
           const key = `${r}-${c}`;
           const x = 22 + c * 38;
-          const y = 66 + r * 46;
-          const isBooked = booked.has(key);
-          const isPicked = key === picked;
+          const y = 94 + r * 36;
+          const isAllotted = allotted.has(key);
+          const isPreferred = key === preferred;
           return (
             <g key={key}>
               <rect
                 x={x}
                 y={y}
                 width="32"
-                height="34"
+                height="27"
                 rx="4"
-                fill={isPicked ? "var(--orange)" : isBooked ? "var(--ink-soft)" : "var(--leaf-pale)"}
-                stroke={isPicked ? "var(--orange-ink)" : isBooked ? "var(--ink)" : "var(--leaf)"}
+                fill={isPreferred ? "var(--orange)" : isAllotted ? "var(--ink-soft)" : "var(--leaf-pale)"}
+                stroke={isPreferred ? "var(--orange-ink)" : isAllotted ? "var(--ink)" : "var(--leaf)"}
                 strokeWidth="1.2"
-                className={isPicked ? s.pick : undefined}
+                className={isPreferred ? s.pick : undefined}
               />
-              {isBooked && <path d={`M${x + 8},${y + 9} l16,16 M${x + 24},${y + 9} l-16,16`} stroke="var(--paper-deep)" strokeOpacity="0.55" />}
-              {!isBooked && (
-                <text x={x + 16} y={y + 21} fontSize="8" textAnchor="middle" fill={isPicked ? "var(--paper-hi)" : "var(--leaf-deep)"} className={s.m}>
+              {isAllotted && <path d={`M${x + 8},${y + 7} l16,13 M${x + 24},${y + 7} l-16,13`} stroke="var(--paper-deep)" strokeOpacity="0.55" />}
+              {!isAllotted && (
+                <text x={x + 16} y={y + 17} fontSize="8" textAnchor="middle" fill={isPreferred ? "var(--paper-hi)" : "var(--leaf-deep)"} className={s.m}>
                   {"ABC"[r]}{c + 1}
                 </text>
               )}
@@ -309,22 +313,25 @@ function Stall({ animate }) {
           );
         })
       )}
-      <text x="114" y="206" fontSize="7" textAnchor="middle" fill="var(--ink-mute)" className={s.m}>ENTRANCE ▼</text>
+      <text x="114" y="207" fontSize="7" textAnchor="middle" fill="var(--ink-mute)" className={s.m}>ENTRANCE ▼</text>
 
-      <rect x="226" y="42" width="86" height="170" rx="8" fill="var(--paper-hi)" stroke="var(--ink)" strokeOpacity="0.12" />
-      <text x="236" y="60" fontSize="7.4" fill="var(--ink-mute)" className={s.m}>SELECTED</text>
-      <text x="236" y="80" fontSize="17" fill="var(--ink)" className={s.serif}>Stall B3</text>
-      <rect x="236" y="90" width="48" height="3.6" rx="1.8" fill="var(--ink)" fillOpacity="0.28" />
-      <rect x="236" y="99" width="62" height="3.6" rx="1.8" fill="var(--ink)" fillOpacity="0.28" />
-      <rect x="236" y="108" width="36" height="3.6" rx="1.8" fill="var(--ink)" fillOpacity="0.28" />
-      <g transform="translate(236 124)">
+      <rect x="226" y="62" width="86" height="150" rx="8" fill="var(--paper-hi)" stroke="var(--ink)" strokeOpacity="0.12" />
+      <text x="236" y="78" fontSize="7" fill="var(--ink-mute)" className={s.m}>YOUR APPLICATION</text>
+      <text x="236" y="96" fontSize="14" fill="var(--ink)" className={s.serif}>3 preferences</text>
+      {["1st · B3", "2nd · A2", "3rd · C4"].map((choice, i) => (
+        <g key={choice}>
+          <rect x="236" y={105 + i * 13} width="66" height="10" rx="5" fill={i === 0 ? "var(--orange-pale)" : "var(--paper-lo)"} />
+          <text x="269" y={113 + i * 13} fontSize="6.8" textAnchor="middle" fill="var(--ink)" className={s.t}>{choice}</text>
+        </g>
+      ))}
+      <g transform="translate(236 151)">
         <rect width="8" height="8" rx="2" fill="var(--leaf-pale)" stroke="var(--leaf)" />
-        <text x="12" y="7" fontSize="6.6" fill="var(--ink-mute)" className={s.m}>free</text>
-        <rect x="36" width="8" height="8" rx="2" fill="var(--ink-soft)" />
-        <text x="48" y="7" fontSize="6.6" fill="var(--ink-mute)" className={s.m}>booked</text>
+        <text x="12" y="7" fontSize="6.4" fill="var(--ink-mute)" className={s.m}>open</text>
+        <rect x="32" width="8" height="8" rx="2" fill="var(--ink-soft)" />
+        <text x="44" y="7" fontSize="6.4" fill="var(--ink-mute)" className={s.m}>allotted</text>
       </g>
-      <rect x="236" y="182" width="66" height="20" rx="10" fill="var(--orange)" />
-      <text x="269" y="195" fontSize="8" textAnchor="middle" fill="var(--paper-hi)" className={s.t}>Book stall</text>
+      <rect x="236" y="184" width="66" height="20" rx="10" fill="var(--orange)" />
+      <text x="269" y="197" fontSize="8" textAnchor="middle" fill="var(--paper-hi)" className={s.t}>Apply for stall</text>
       <g className={s.pointer}>
         <path d="M198 182 l0 14 3.6 -3.4 3 6.4 2.6 -1.2 -3 -6.2 5 -0.2z" fill="var(--ink)" stroke="var(--paper-hi)" strokeWidth="1" strokeLinejoin="round" />
       </g>
@@ -764,7 +771,18 @@ function Skoolin({ animate }) {
   );
 }
 
-const screens = { vmeetio: VMeetio, arbee: Arbee, rbac: Rbac, recruitify: Recruitify, stall: Stall, khaati: Khaati, homeo: Homeo, payflow: PayFlow, finova: Finova, skoolin: Skoolin, };
+const screens = {
+  vmeetio: VMeetio,
+  arbee: Arbee,
+  rbac: Rbac,
+  recruitify: Recruitify,
+  bookmyevent: BookMyEvent,
+  khaati: Khaati,
+  homeo: Homeo,
+  payflow: PayFlow,
+  finova: Finova,
+  skoolin: Skoolin,
+};
 
 /** Renders a project's interface sketch as an SVG <g> in a 320×225 space. */
 export function ProjectScreen({ id, animate = false }) {

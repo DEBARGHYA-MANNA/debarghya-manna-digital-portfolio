@@ -74,7 +74,7 @@
   opacity: 0.95;
 }
 
-/* monitor: cycles through the five project sketches, 5s each */
+/* monitor: cycles through the project sketches, 5s each */
 .slide {
   opacity: 0;
   animation: cycle 25s linear infinite both;
