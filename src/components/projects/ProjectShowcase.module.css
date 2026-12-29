@@ -53,7 +53,7 @@
   .cell_vmeetio {
     grid-column: 1 / -1;
   }
-  .cell_bookmystall {
+  .cell_bookmyevent {
     grid-column: 1 / span 5;
   }
   .cell_recruitify {
@@ -66,5 +66,8 @@
   .cell_arbee {
     grid-column: 8 / -1;
     margin-top: clamp(2rem, 8vw, 7rem);
+  }
+  .cell_skoolin {
+    grid-column: 1 / -1;
   }
 }

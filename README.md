@@ -14,8 +14,8 @@ npm run build    # outputs a single self-contained dist/index.html (fonts inline
 
 | Route | Page | Contents |
 | --- | --- | --- |
-| `#/` | **Home** | Hero + workshop scene, three featured projects, capability lines, the parts cabinet, CTA |
-| `#/work` | **01 Work** | All nine project plates + case-study sheet (`#/work?project=payflow` opens one directly) |
+| `#/` | **Home** | Hero + workshop scene, four featured projects, capability lines, the parts cabinet, CTA |
+| `#/work` | **01 Work** | All ten project plates + case-study sheet (`#/work?project=payflow` opens one directly) |
 | `#/about` | **02 About** | Full-width header, the maker, how I work, and the experience logbook |
 | `#/build` | **03 Build notes** | Blueprints: architecture and patterns |
 | `#/contact` | **04 Contact** | The workshop at dusk, email, LinkedIn, GitHub, résumé |
@@ -31,16 +31,16 @@ next page, so the site still reads as one connected place.
 
 ## Live now
 - Email, LinkedIn and GitHub are real (`src/data/socialLinks.js`). The résumé link points at `public/assets/resume/` — drop your file there.
-- Nine projects with interface sketches (`src/data/projects.js`).
+- Ten projects with interface sketches (`src/data/projects.js`).
 - Three experience entries: Webhibe Technologies (current), Netfotech Solutions ×2.
 
 ## Still to do
 
 | What | Where |
 | --- | --- |
-| **Stack lists** for Homeo Storage, PayFlow and Finova (shown as "stack · to be confirmed") | `src/data/projects.js` |
+| **Stack lists** for projects still marked "stack · to be confirmed" (including Skoolin) | `src/data/projects.js` |
 | **Screenshots** — previews are interface sketches drawn from each project's scope | `src/data/projects.js` |
-| **GitHub links**, and demo links for the original five projects | `src/data/projects.js` (`links`) |
+| **GitHub and demo links** for projects still marked as pending | `src/data/projects.js` (`links`) |
 | **Résumé PDF** — drop your own file into `public/assets/resume/` as `Debarghya-Manna-Resume.pdf` (nothing is generated) | `public/assets/resume/` |
 | Review the wording of the responsibilities in the logbook | `src/data/experience.js` |
 | Hide the orange "to confirm" notes | `src/data/site.js` → `showDraftNotes: false` |
@@ -58,7 +58,7 @@ src/
     hero/            iso.js (isometric projection toolkit) · WorkshopScene · WorkshopBuilding
                      ComputerMonitor · Environment · Details · Primitives · Spot · HeroContent
     projects/        ProjectShowcase · ProjectCard · ProjectDetails (dialog) · ProjectScreens
-                     (the nine interface sketches) · BrowserFrame
+                     (the ten interface sketches) · BrowserFrame
     sections/        About · Experience · Toolkit · BehindTheBuild · Contact
     layout/          Navigation · Footer · SectionWrapper · PageFolio (the "next page" band)
     ui/              Button · SectionLabel · AnimatedText · Reveal · Icons · CustomCursor · DraftNote
@@ -79,5 +79,5 @@ Nothing here invents employers, metrics, clients or results. Unverified facts ar
 marked with orange sticky notes, and the site's copy states that project previews are interface
 sketches rather than screenshots.
 
-VMeetio, Arbee Boutique, RBAC Admin System, Recruitify, BookMyStall, Khaati Dairy, Homeo Storage,
-PayFlow and Finova are the owner's projects; descriptions describe scope and approach only.
+Finova, PayFlow, Homeo Storage, Khaati Dairy, VMeetio, BookMyEvent, Recruitify, RBAC Admin System,
+Arbee Boutique and Skoolin are the owner's projects; descriptions describe scope and approach only.

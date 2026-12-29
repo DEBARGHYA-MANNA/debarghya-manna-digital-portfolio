@@ -169,7 +169,7 @@ function Roof({ onHover, hrefFor, projectLabel }) {
       <polygon points={eaveBand} fill={C.roofR} stroke={C.ink} strokeWidth={SW} />
       <polygon points={bargeBand} fill={C.roofD} stroke={C.ink} strokeWidth={SW} />
 
-      <Skylight id="stall" x0={2.3} x1={3.45} t0={0.32} t1={0.8} crop="12 44 204 150" label={projectLabel("stall")} href={hrefFor("stall")} onHover={onHover} />
+      <Skylight id="bookmyevent" x0={2.3} x1={3.45} t0={0.32} t1={0.8} crop="12 44 204 150" label={projectLabel("bookmyevent")} href={hrefFor("bookmyevent")} onHover={onHover} />
       <Skylight id="recruitify" x0={3.75} x1={4.9} t0={0.32} t1={0.8} crop="8 42 300 160" label={projectLabel("recruitify")} href={hrefFor("recruitify")} onHover={onHover} />
 
       <Box x={xa - 0.05} y={ridgeY - 0.14} z={ridgeZ - 0.02} w={xb - xa + 0.1} d={0.28} h={0.14} top={C.roofHi} left={C.roofL} right={C.roofR} sw={1.4} />
