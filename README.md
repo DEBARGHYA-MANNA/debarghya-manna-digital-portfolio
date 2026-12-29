@@ -30,9 +30,16 @@ without needing a server. Each page has exactly one `h1`, and a **folio band** h
 next page, so the site still reads as one connected place.
 
 ## Live now
-- Email, LinkedIn and GitHub are real (`src/data/socialLinks.js`). The résumé link points at `public/assets/resume/` — drop your file there.
+- Email, LinkedIn and GitHub are real (`src/data/socialLinks.js`). Two résumé PDFs are available in `public/assets/resume/`: an ATS-friendly default and a website-themed alternate.
 - Ten projects with interface sketches (`src/data/projects.js`).
 - Three experience entries: Webhibe Technologies (current), Netfotech Solutions ×2.
+
+## Résumé downloads
+
+- `public/assets/resume/Debarghya-Manna-Resume-ATS.pdf` — single-column, ATS-friendly layout with selectable text and standard headings.
+- `public/assets/resume/Debarghya-Manna-Resume-Website.pdf` — matching the website's warm-paper, ink, green, sky and orange theme.
+
+The default download uses the ATS file. The themed alternate is linked from the contact page and mobile menu; both paths are configured in `src/data/socialLinks.js`.
 
 ## Still to do
 
@@ -41,7 +48,6 @@ next page, so the site still reads as one connected place.
 | **Stack lists** for projects still marked "stack · to be confirmed" (including Skoolin) | `src/data/projects.js` |
 | **Screenshots** — previews are interface sketches drawn from each project's scope | `src/data/projects.js` |
 | **GitHub and demo links** for projects still marked as pending | `src/data/projects.js` (`links`) |
-| **Résumé PDF** — drop your own file into `public/assets/resume/` as `Debarghya-Manna-Resume.pdf` (nothing is generated) | `public/assets/resume/` |
 | Review the wording of the responsibilities in the logbook | `src/data/experience.js` |
 | Hide the orange "to confirm" notes | `src/data/site.js` → `showDraftNotes: false` |
 | Availability line (currently "Open to conversations") | `src/data/site.js` → `availability` |

@@ -85,7 +85,13 @@ export default function Navigation({ route }) {
             </ul>
           </nav>
 
-          <a href={contact.resume.href} download={contact.resume.filename} className={styles.resume}>
+          <a
+            href={contact.resume.href}
+            download={contact.resume.filename}
+            className={styles.resume}
+            title="Download ATS-friendly résumé"
+            aria-label="Download ATS-friendly résumé"
+          >
             Résumé <Icon name="download" size={15} />
           </a>
 
@@ -138,9 +144,18 @@ export default function Navigation({ route }) {
             </nav>
 
             <div className={styles.sheetFoot}>
-              <a href={contact.resume.href} download={contact.resume.filename} className={styles.sheetResume}>
-                Download résumé <Icon name="download" size={15} />
-              </a>
+              <div className={styles.sheetDownloads}>
+                <a href={contact.resume.href} download={contact.resume.filename} className={styles.sheetResume}>
+                  Download ATS résumé <Icon name="download" size={15} />
+                </a>
+                <a
+                  href={contact.resumeThemed.href}
+                  download={contact.resumeThemed.filename}
+                  className={`${styles.sheetResume} ${styles.sheetResumeThemed}`}
+                >
+                  Website-themed résumé <Icon name="download" size={15} />
+                </a>
+              </div>
               <p>
                 {site.location}
                 <br />
