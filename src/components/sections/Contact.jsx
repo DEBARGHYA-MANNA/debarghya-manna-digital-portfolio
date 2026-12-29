@@ -6,7 +6,6 @@ import SectionLabel from "../ui/SectionLabel.jsx";
 import AnimatedText from "../ui/AnimatedText.jsx";
 import Reveal from "../ui/Reveal.jsx";
 import Icon from "../ui/Icons.jsx";
-import DraftNote from "../ui/DraftNote.jsx";
 import WorkshopScene from "../hero/WorkshopScene.jsx";
 import useMediaQuery from "../../hooks/useMediaQuery.js";
 import styles from "./Contact.module.css";
@@ -91,6 +90,12 @@ export default function Contact() {
             </ul>
           </Reveal>
 
+          <p className={styles.themedDownload}>
+            <a href={contact.resumeThemed.href} download={contact.resumeThemed.filename}>
+              <Icon name="download" size={14} /> Download website-themed résumé
+            </a>
+          </p>
+
           <Reveal className={styles.meta} delay={0.25}>
             <p className={styles.place}>
               <Icon name="pin" size={16} /> {site.location}
@@ -101,9 +106,6 @@ export default function Contact() {
                 {site.availability.label}
               </p>
             )}
-            {/* <DraftNote className={styles.draft}>
-              One thing left: drop your résumé PDF into public/assets/resume/ as Debarghya-Manna-Resume.pdf. Everything else here is live.
-            </DraftNote> */}
           </Reveal>
         </div>
 

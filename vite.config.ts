@@ -20,4 +20,9 @@ export default defineConfig({
     port: 5179,
     strictPort: true,
   },
+  preview: {
+    host: "0.0.0.0",
+    // Arena previews use a sandbox-specific hostname; this setting is preview-only.
+    allowedHosts: true,
+  },
 });
