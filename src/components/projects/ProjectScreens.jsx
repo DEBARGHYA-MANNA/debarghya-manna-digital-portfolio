@@ -570,7 +570,201 @@ function Finova({ animate }) {
   );
 }
 
-const screens = { vmeetio: VMeetio, arbee: Arbee, rbac: Rbac, recruitify: Recruitify, stall: Stall, khaati: Khaati, homeo: Homeo, payflow: PayFlow, finova: Finova };
+
+/* ───────────────────────── Skoolin ───────────────────────── */
+function Skoolin({ animate }) {
+  const countries = [
+    { x: 14, name: "UK", code: "GB", color: "#dce9f8" },
+    { x: 112, name: "Canada", code: "CA", color: "#f7e2d9" },
+    { x: 210, name: "Australia", code: "AU", color: "#e4ebd9" },
+  ];
+
+  const courses = [
+    { name: "Computer Science", tag: "UG", color: "var(--sky-soft)" },
+    { name: "Business & MBA", tag: "PG", color: "var(--orange-pale)" },
+    { name: "Data Analytics", tag: "PG", color: "var(--leaf-pale)" },
+  ];
+
+  return (
+    <g className={cls(animate)}>
+      <rect width="320" height="225" fill="var(--paper-hi)" />
+
+      {/* Header */}
+      <rect width="320" height="31" fill="var(--paper-hi)" />
+      <circle cx="20" cy="15.5" r="8" fill="var(--sky)" />
+      <path
+        d="M16 16l4-5 4 5-4 4z"
+        fill="var(--paper-hi)"
+      />
+      <text
+        x="33" y="20" fontSize="13"
+        fill="var(--ink)" className={s.serif}
+      >
+        skoolin
+      </text>
+
+      {["Explore", "Universities", "Courses"].map((v, i) => (
+        <text
+          key={v}
+          x={[112, 166, 245][i]}
+          y="19"
+          fontSize="7"
+          fill="var(--ink-soft)"
+          className={s.t}
+        >
+          {v}
+        </text>
+      ))}
+
+      <circle cx="300" cy="15" r="8" fill="var(--sky-soft)" />
+
+      {/* Hero */}
+      <rect
+        x="10" y="37" width="300" height="83"
+        rx="8" fill="var(--sky-soft)"
+      />
+
+      <rect
+        x="20" y="46" width="92" height="12"
+        rx="6" fill="var(--paper-hi)"
+      />
+      <text
+        x="66" y="54.5" fontSize="6.5"
+        textAnchor="middle" fill="var(--sky-deep)"
+        className={s.t}
+      >
+        YOUR GLOBAL JOURNEY
+      </text>
+
+      <text
+        x="20" y="77" fontSize="16"
+        fill="var(--ink)" className={s.serif}
+      >
+        Dream bigger.
+      </text>
+      <text
+        x="20" y="94" fontSize="16"
+        fill="var(--sky-deep)" className={s.serif}
+      >
+        Study abroad.
+      </text>
+
+      <rect
+        x="20" y="101" width="83" height="13"
+        rx="6.5" fill="var(--ink)"
+      />
+      <text
+        x="61.5" y="110" fontSize="6.8"
+        textAnchor="middle" fill="var(--paper-hi)"
+        className={s.t}
+      >
+        Explore opportunities
+      </text>
+
+      {/* Globe illustration */}
+      <circle cx="258" cy="80" r="29" fill="var(--paper-hi)" />
+      <circle
+        cx="258" cy="80" r="24"
+        fill="var(--sky-soft)"
+        stroke="var(--sky-deep)" strokeWidth="1"
+      />
+      <ellipse
+        cx="258" cy="80" rx="11" ry="24"
+        fill="none" stroke="var(--sky-deep)"
+        strokeOpacity=".45"
+      />
+      <path
+        d="M235 80h46 M239 68q19 9 38 0 M239 92q19-9 38 0"
+        fill="none" stroke="var(--sky-deep)"
+        strokeOpacity=".45" strokeWidth="1"
+      />
+      <path
+        d="M248 68l5-5 7 3 3 7-5 3-2 8-7-2-4-7z"
+        fill="var(--leaf)"
+      />
+      <circle cx="283" cy="52" r="5" fill="var(--orange)" />
+      <path
+        d="M281 52h4M283 50v4"
+        stroke="var(--paper-hi)" strokeWidth="1"
+      />
+
+      {/* Countries */}
+      <text
+        x="14" y="137" fontSize="8.5"
+        fill="var(--ink)" className={s.t}
+      >
+        Popular destinations
+      </text>
+      <text
+        x="306" y="137" fontSize="6.5"
+        textAnchor="end" fill="var(--sky-deep)" className={s.m}
+      >
+        View all 30+
+      </text>
+
+      {countries.map((c) => (
+        <g key={c.name}>
+          <rect
+            x={c.x} y="144" width="92" height="35"
+            rx="5" fill={c.color}
+          />
+          <circle
+            cx={c.x + 16} cy="161.5" r="10"
+            fill="var(--paper-hi)"
+          />
+          <text
+            x={c.x + 16} y="164"
+            fontSize="6.5" textAnchor="middle"
+            fill="var(--ink)" className={s.t}
+          >
+            {c.code}
+          </text>
+          <text
+            x={c.x + 31} y="164"
+            fontSize="7.5" fill="var(--ink)"
+            className={s.t}
+          >
+            {c.name}
+          </text>
+        </g>
+      ))}
+
+      {/* Courses */}
+      <text
+        x="14" y="194" fontSize="8.5"
+        fill="var(--ink)" className={s.t}
+      >
+        Find your perfect course
+      </text>
+
+      {courses.map((c, i) => (
+        <g key={c.name}>
+          <rect
+            x={14 + i * 100} y="200"
+            width="92" height="19" rx="4"
+            fill={c.color}
+          />
+          <text
+            x={20 + i * 100} y="212"
+            fontSize="6.6" fill="var(--ink)"
+            className={s.t}
+          >
+            {c.name}
+          </text>
+          <text
+            x={99 + i * 100} y="212"
+            fontSize="5.8" textAnchor="end"
+            fill="var(--ink-mute)" className={s.m}
+          >
+            {c.tag}
+          </text>
+        </g>
+      ))}
+    </g>
+  );
+}
+
+const screens = { vmeetio: VMeetio, arbee: Arbee, rbac: Rbac, recruitify: Recruitify, stall: Stall, khaati: Khaati, homeo: Homeo, payflow: PayFlow, finova: Finova, skoolin: Skoolin, };
 
 /** Renders a project's interface sketch as an SVG <g> in a 320×225 space. */
 export function ProjectScreen({ id, animate = false }) {

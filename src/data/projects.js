@@ -31,7 +31,7 @@ export const projects = [
       "Number formatting, loading and empty states treated as first-class cases, not afterthoughts.",
       "Responsive grid that collapses panels into a single column without losing the order of importance.",
     ],
-    links: { demo: "https://finova-debarghya.vercel.app/", github: null },
+    links: { demo: "https://finova-debarghya.vercel.app/", github: "https://github.com/DEBARGHYA-MANNA/finova" },
     draft: true,
   },
   {
@@ -56,7 +56,7 @@ export const projects = [
       "Loading, success and error states designed per step, not bolted on afterwards.",
       "Reusable form controls with consistent validation and feedback.",
     ],
-    links: { demo: "https://payflow-debarghya.vercel.app/", github: null },
+    links: { demo: "https://payflow-debarghya.vercel.app/", github: "https://github.com/DEBARGHYA-MANNA/payflow" },
     draft: true,
   },
   {
@@ -67,7 +67,7 @@ export const projects = [
     size: "lg",
     summary: "A storage management system for organising what is kept where — inventory, records and retrieval in one tidy, searchable interface.",
     accent: "var(--leaf-pale)",
-    preview: "homeo",
+    preview: "homoeo",
     stack: [],
     contribution: [
       "Frontend for the storage system: records, inventory views and search.",
@@ -81,7 +81,7 @@ export const projects = [
       "Search and filter state kept shareable, so a filtered view can be restored or sent to someone.",
       "Reusable table and form components across the management screens.",
     ],
-    links: { demo: "https://homeo-storage-frontend.vercel.app/", github: null },
+    links: { demo: "https://homeo-storage-frontend.vercel.app/", github: "https://github.com/DEBARGHYA-MANNA/homeo-storage-frontend" },
     draft: true,
   },
   {
@@ -106,7 +106,7 @@ export const projects = [
       "Image-led layout with reserved space to avoid layout shift while photos load.",
       "Mobile-first ordering flow with large, reachable touch targets.",
     ],
-    links: { demo: "https://khaati-dairy.vercel.app/", github: null },
+    links: { demo: "https://khaati-dairy.vercel.app/", github: "https://github.com/DEBARGHYA-MANNA/Dairy-Project" },
     draft: true,
   },
   {
@@ -131,7 +131,7 @@ export const projects = [
       "Socket and media subscriptions owned by hooks, with strict cleanup on unmount and reconnect.",
       "Grid layout computed from participant count rather than fixed breakpoints.",
     ],
-    links: { demo: null, github: null },
+    links: { demo: "https://www.vmeetio.com/", github: null },
     draft: true,
   },
   {
@@ -206,7 +206,7 @@ export const projects = [
       "Route guards and navigation generated from the same permission data.",
       "Forms and tables that gracefully degrade to read-only rather than disappearing.",
     ],
-    links: { demo: null, github: null },
+    links: { demo: "http://65.0.132.74:9233/", github: null },
     draft: true,
   },
   {
@@ -231,7 +231,36 @@ export const projects = [
       "Product listing driven by URL-friendly filter state, so views can be shared and restored.",
       "Image-first layout with reserved space to avoid layout shift while photos load.",
     ],
-    links: { demo: null, github: null },
+    links: { demo: "https://arbeeboutique.com/", github: null },
+    draft: true,
+  },
+  {
+    id: "skoolin",
+    plate: "10",
+    name: "Skoolin",
+    category: "Education platform",
+    size: "xl",
+    preview: "skoolin",
+    accent: "var(--sky-soft)",
+    summary:
+      "A study-abroad platform that helps students explore universities, discover courses and navigate the journey towards studying overseas — bringing opportunities and essential information into one place.",
+    stack: [],
+    contribution: [
+      "Platform interface for exploring universities, courses and study-abroad opportunities.",
+      "Structured information layouts to make university and course discovery easier.",
+      "Responsive user experience for students researching opportunities across devices.",
+    ],
+    challenge:
+      "Studying abroad involves many decisions: choosing a country, comparing universities, understanding courses and navigating visa requirements. The challenge is presenting a large amount of information in a clear, approachable experience that helps students make informed decisions.",
+    implementation: [
+      "Reusable layouts and components for university and course information.",
+      "Organised information architecture to make browsing and discovery intuitive.",
+      "Responsive interface designed for a consistent experience across desktop and mobile.",
+    ],
+    links: {
+      demo: "https://skoolin.in/",
+      github: null,
+    },
     draft: true,
   },
 ];
