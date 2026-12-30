@@ -12,7 +12,7 @@ import Button from "../components/ui/Button.jsx";
 import PageFolio from "../components/layout/PageFolio.jsx";
 import styles from "./Home.module.css";
 
-const FEATURED = ["vmeetio", "khaati", "finova"];
+const FEATURED = ["finova", "payflow", "homeo-storage", "skoolin"];
 
 const CAPABILITIES = [
   {
@@ -44,7 +44,7 @@ export default function Home() {
       <SectionWrapper id="featured">
         <header className={styles.head}>
           <SectionLabel>on the bench</SectionLabel>
-          <AnimatedText as="h2" className={styles.title} lines={["Three things", "I've been *building.*"]} />
+          <AnimatedText as="h2" className={styles.title} lines={["Four things", "I've been *building.*"]} />
         </header>
 
         <ul role="list" className={styles.list}>

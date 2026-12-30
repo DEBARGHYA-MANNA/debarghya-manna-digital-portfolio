@@ -58,7 +58,7 @@ export default function BehindTheBuild() {
         </SectionLabel>
         <AnimatedText as="h1" id="build-title" className={styles.title} lines={["Behind the", "*build.*"]} />
         <Reveal as="p" className={styles.sub} delay={0.1}>
-          The habits that sit underneath the screens. These snippets are small, simplified patterns written for this page. They show how I approach a
+          The habits underneath the screens. These snippets are small, simplified patterns written for this page — they show how I approach a
           problem, not anyone's production code.
         </Reveal>
       </header>

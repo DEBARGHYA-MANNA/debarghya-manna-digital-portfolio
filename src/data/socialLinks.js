@@ -1,5 +1,6 @@
-// Contact points. Only the résumé is still a placeholder: drop your PDF into /public
-// under the same file name and set placeholder: false.
+// Contact points and static résumé downloads.
+// Both PDFs live in public/assets/resume/. The default download is ATS-friendly;
+// the website-themed edition is available separately for future use.
 
 export const contact = {
   email: {
@@ -22,10 +23,16 @@ export const contact = {
   },
   resume: {
     label: "Résumé",
-    value: "PDF · one page",
-    // Served from /public. Swap the file for your real résumé, keeping the name.
-    href: "/Debarghya-Manna-Resume.pdf",
-    filename: "Debarghya-Manna-Resume.pdf",
-    placeholder: true,
+    value: "resume PDF · single page",
+    href: "/assets/resume/Resume_Debarghya_Manna_Portfolio.pdf",
+    filename: "Resume_Debarghya_Manna_Portfolio.pdf",
+    placeholder: false,
+  },
+  resumeThemed: {
+    label: "Website résumé",
+    value: "PDF · website theme",
+    href: "/assets/resume/Resume_Debarghya_Manna_Portfolio.pdf",
+    filename: "Resume_Debarghya_Manna_Portfolio.pdf",
+    placeholder: false,
   },
 };

@@ -34,9 +34,9 @@ export default function ProjectShowcase() {
         <AnimatedText as="h1" id="work-title" className={styles.title} lines={["Selected *work*,", "taken apart."]} />
         <Reveal className={styles.note} delay={0.15}>
           <p>
-            {projects.length} products, each shown as an <strong>interface sketch</strong>: a drawing made from the project's real scope, standing in
-            until screenshots arrive. Open any plate for the contribution, the technical challenge and how it was built — live demos open from inside
-            the case study where they exist.
+            {projects.length} products, each drawn here as an <strong>interface sketch</strong> — a drawing built from the project's real scope,
+            standing in until screenshots arrive. Open any plate to read the contribution, the technical challenge and how it was built; live demos
+            open from inside the case study where they exist.
           </p>
         </Reveal>
       </header>

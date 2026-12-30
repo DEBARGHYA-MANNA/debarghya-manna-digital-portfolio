@@ -212,6 +212,21 @@
   text-decoration: none;
 }
 
+.sheetDownloads {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.sheetResumeThemed {
+  background: transparent;
+  color: var(--ink);
+}
+
+.sheetResumeThemed:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
 @media (max-width: 860px) {
   .desktop,
   .resume {

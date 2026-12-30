@@ -65,7 +65,11 @@ export default function Navigation({ route }) {
     <>
       <header className={bar}>
         <div className={`container ${styles.bar}`}>
-          <a href="#/" className={styles.brand} aria-label={`${site.name} — home`}>
+          <a
+            href="#/"
+            className={styles.brand}
+            aria-label={`${site.name} — home`}
+          >
             <Mark />
             <span className={styles.name}>{site.name}</span>
           </a>
@@ -76,7 +80,11 @@ export default function Navigation({ route }) {
                 const on = route.path === l.path;
                 return (
                   <li key={l.path}>
-                    <a href={`#${l.path}`} className={`${styles.link} ${on ? styles.active : ""}`} aria-current={on ? "page" : undefined}>
+                    <a
+                      href={`#${l.path}`}
+                      className={`${styles.link} ${on ? styles.active : ""}`}
+                      aria-current={on ? "page" : undefined}
+                    >
                       {l.label}
                     </a>
                   </li>
@@ -85,7 +93,13 @@ export default function Navigation({ route }) {
             </ul>
           </nav>
 
-          <a href={contact.resume.href} download={contact.resume.filename} className={styles.resume}>
+          <a
+            href={contact.resume.href}
+            download={contact.resume.filename}
+            className={styles.resume}
+            title="Download résumé"
+            aria-label="Download résumé"
+          >
             Résumé <Icon name="download" size={15} />
           </a>
 
@@ -118,7 +132,12 @@ export default function Navigation({ route }) {
             <nav aria-label="Mobile" className={styles.sheetNav}>
               <ol role="list" className={styles.sheetList}>
                 <li>
-                  <a ref={firstLinkRef} href="#/" className={styles.sheetLink} aria-current={route.path === "/" ? "page" : undefined}>
+                  <a
+                    ref={firstLinkRef}
+                    href="#/"
+                    className={styles.sheetLink}
+                    aria-current={route.path === "/" ? "page" : undefined}
+                  >
                     <span className={styles.sheetNum}>00</span>
                     <span>Home</span>
                   </a>
@@ -127,7 +146,11 @@ export default function Navigation({ route }) {
                   const on = route.path === l.path;
                   return (
                     <li key={l.path}>
-                      <a href={`#${l.path}`} className={`${styles.sheetLink} ${on ? styles.sheetActive : ""}`} aria-current={on ? "page" : undefined}>
+                      <a
+                        href={`#${l.path}`}
+                        className={`${styles.sheetLink} ${on ? styles.sheetActive : ""}`}
+                        aria-current={on ? "page" : undefined}
+                      >
                         <span className={styles.sheetNum}>{l.number}</span>
                         <span>{l.label}</span>
                       </a>
@@ -138,9 +161,18 @@ export default function Navigation({ route }) {
             </nav>
 
             <div className={styles.sheetFoot}>
-              <a href={contact.resume.href} download={contact.resume.filename} className={styles.sheetResume}>
-                Download résumé <Icon name="download" size={15} />
-              </a>
+              <div className={styles.sheetDownloads}>
+                {/* <a href={contact.resume.href} download={contact.resume.filename} className={styles.sheetResume}>
+                  Download ATS résumé <Icon name="download" size={15} />
+                </a> */}
+                <a
+                  href={contact.resumeThemed.href}
+                  download={contact.resumeThemed.filename}
+                  className={`${styles.sheetResume} ${styles.sheetResumeThemed}`}
+                >
+                  Download résumé <Icon name="download" size={15} />
+                </a>
+              </div>
               <p>
                 {site.location}
                 <br />

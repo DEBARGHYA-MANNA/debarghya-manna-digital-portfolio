@@ -6,7 +6,6 @@ import SectionLabel from "../ui/SectionLabel.jsx";
 import AnimatedText from "../ui/AnimatedText.jsx";
 import Reveal from "../ui/Reveal.jsx";
 import Icon from "../ui/Icons.jsx";
-import DraftNote from "../ui/DraftNote.jsx";
 import WorkshopScene from "../hero/WorkshopScene.jsx";
 import useMediaQuery from "../../hooks/useMediaQuery.js";
 import styles from "./Contact.module.css";
@@ -46,8 +45,8 @@ export default function Contact() {
           </SectionLabel>
           <AnimatedText as="h1" id="contact-title" className={styles.title} lines={["Let's build", "something", "*worth using.*"]} />
           <Reveal as="p" className={styles.lead} delay={0.1}>
-            The lights are on. If you have an interface that needs building, a product that needs another pair of careful hands, or just a question about
-            how something here was made, say hello.
+            The lights are on. Got an interface that needs building, a product that needs another pair of careful hands, or a question about how
+            something here was made? Say hello.
           </Reveal>
 
           <Reveal className={styles.mail} delay={0.15}>
@@ -91,6 +90,12 @@ export default function Contact() {
             </ul>
           </Reveal>
 
+          <p className={styles.themedDownload}>
+            <a href={contact.resumeThemed.href} download={contact.resumeThemed.filename}>
+              <Icon name="download" size={14} /> Download website-themed résumé
+            </a>
+          </p>
+
           <Reveal className={styles.meta} delay={0.25}>
             <p className={styles.place}>
               <Icon name="pin" size={16} /> {site.location}
@@ -101,9 +106,6 @@ export default function Contact() {
                 {site.availability.label}
               </p>
             )}
-            {/* <DraftNote className={styles.draft}>
-              One thing left: add your résumé PDF to /public as Debarghya-Manna-Resume.pdf. Everything else here is live.
-            </DraftNote> */}
           </Reveal>
         </div>
 

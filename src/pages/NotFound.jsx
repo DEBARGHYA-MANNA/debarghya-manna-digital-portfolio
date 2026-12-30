@@ -13,7 +13,7 @@ export default function NotFound() {
           <br />
           <em>workshop.</em>
         </h1>
-        <p className={styles.text}>That page isn't part of this workshop. Everything else is one click away.</p>
+        <p className={styles.text}>That page isn't part of the workshop. Everything else is one click away.</p>
         <div className={styles.actions}>
           <Button href="#/" icon="arrow-right">
             Back to the workshop

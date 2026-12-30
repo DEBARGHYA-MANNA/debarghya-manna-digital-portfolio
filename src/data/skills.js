@@ -5,7 +5,7 @@ export const skillGroups = [
   {
     id: "frontend",
     label: "Frontend",
-    blurb: "The core of the work.",
+    blurb: "Where most of the hours go.",
     items: [
       { name: "React.js", note: "Component-driven interfaces: hooks, composition and state kept close to where it is used." },
       { name: "Next.js", note: "Routing, rendering modes and sensible defaults for shipping React applications." },
@@ -17,7 +17,7 @@ export const skillGroups = [
   {
     id: "state",
     label: "State",
-    blurb: "Keeping data predictable.",
+    blurb: "Keeping data predictable and boring.",
     items: [
       { name: "Redux Toolkit", note: "Predictable app-wide state for workflow-heavy products: slices, thunks and selectors." },
       { name: "Context API", note: "Lightweight shared state — auth, theme, permissions — without reaching for a store." },
@@ -26,7 +26,7 @@ export const skillGroups = [
   {
     id: "ui",
     label: "Styling & UI",
-    blurb: "How it looks and moves.",
+    blurb: "How it looks, feels and moves.",
     items: [
       { name: "Tailwind CSS", note: "Fast, consistent styling with a design-token mindset." },
       { name: "Material UI", note: "Data-heavy admin screens — tables, forms, dialogs — on a solid component base." },
@@ -37,7 +37,7 @@ export const skillGroups = [
   {
     id: "realtime",
     label: "Real-time",
-    blurb: "Interfaces that stay live.",
+    blurb: "Interfaces that never wait for a refresh.",
     items: [
       { name: "WebSockets", note: "Persistent connections for updates that should not wait for a refresh." },
       { name: "Socket.IO", note: "Rooms, events and reconnection handling for live features." },
@@ -59,7 +59,7 @@ export const skillGroups = [
   {
     id: "tools",
     label: "Tools",
-    blurb: "Day-to-day workshop.",
+    blurb: "The day-to-day.",
     items: [
       { name: "Git", note: "Small branches and readable history." },
       { name: "GitHub", note: "Pull requests, reviews and collaboration." },

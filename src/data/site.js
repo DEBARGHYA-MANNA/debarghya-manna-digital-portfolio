@@ -9,7 +9,7 @@ export const site = {
   experience: "2+ years",
 
   intro:
-    "Building interfaces for the web since 2023: polished screens, interactive products, and the kind of workflow-heavy applications where the small details decide whether anyone enjoys using them.",
+    "Building interfaces for the web since 2023. The work sits where design meets logic: products with real rules, real edge cases, and screens that make both feel simple.",
 
   // Flip to false once every placeholder below has been replaced.
   // This hides the little orange "to confirm" sticky notes across the site.
@@ -19,7 +19,7 @@ export const site = {
   availability: {
     show: true,
     label: "Open to conversations",
-    detail: "Frontend roles, collaborations and interesting problems.",
+    detail: "Frontend roles, collaborations and interesting problems to work through.",
   },
 };
 

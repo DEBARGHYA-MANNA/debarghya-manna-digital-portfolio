@@ -19,25 +19,25 @@ const PROJECT_NAMES = {
   arbee: "Arbee Boutique",
   rbac: "RBAC Admin System",
   recruitify: "Recruitify",
-  stall: "BookMyStall",
+  bookmyevent: "BookMyEvent",
 };
 const PROJECT_TAGS = {
   vmeetio: "Real-time meetings",
   arbee: "E-commerce",
   rbac: "Role-based admin",
   recruitify: "HR recruitment",
-  stall: "Stall booking",
+  bookmyevent: "Event stall booking",
 };
 
 const LABELS = {
-  monitor: { title: "Selected work", text: "Five interface sketches, one click away.", at: P(8.0, 4.1, 3.75) },
+  monitor: { title: "Selected work", text: "Project interface sketches, one click away.", at: P(8.0, 4.1, 3.75) },
   sign: { title: "About", text: "Read the story behind the workshop.", at: P(3.0, 7.2, 2.95) },
   door: { title: "Contact", text: "Knock, knock — say hello.", at: P(2.1, 7.2, 2.3) },
   vmeetio: { title: PROJECT_NAMES.vmeetio, text: PROJECT_TAGS.vmeetio, at: P(3.8, 7.2, 2.4) },
   arbee: { title: PROJECT_NAMES.arbee, text: PROJECT_TAGS.arbee, at: P(4.8, 4.6, 2.4) },
   rbac: { title: PROJECT_NAMES.rbac, text: PROJECT_TAGS.rbac, at: P(4.8, 6.25, 2.4) },
   recruitify: { title: PROJECT_NAMES.recruitify, text: PROJECT_TAGS.recruitify, at: P(4.3, 5.95, 4.35) },
-  stall: { title: PROJECT_NAMES.stall, text: PROJECT_TAGS.stall, at: P(2.9, 5.95, 4.35) },
+  bookmyevent: { title: PROJECT_NAMES.bookmyevent, text: PROJECT_TAGS.bookmyevent, at: P(2.9, 5.95, 4.35) },
   kulhad: { title: "Kulhad chai", text: "A small nod to Kolkata.", at: P(6.55, 4.4, 1.8) },
   signpost: { title: "Kolkata, India", text: "22.57° N · 88.36° E — home base.", at: P(0.73, 8.78, 2.2) },
 };
@@ -85,7 +85,7 @@ export default function WorkshopScene({
 
   const dusk = mood === "dusk";
   // At dusk (contact page) the scene is atmosphere: only the door stays a real link.
-  const hrefFor = (id) => (dusk ? undefined : `#/work?project=${id === "stall" ? "bookmystall" : id}`);
+  const hrefFor = (id) => (dusk ? undefined : `#/work?project=${id}`);
   const projectLabel = (id) => `${PROJECT_NAMES[id]} — ${PROJECT_TAGS[id]}. Open the case study.`;
   const ariaLabel = dusk
     ? "Illustration of the workshop at dusk, windows lit and the moon out. The door is a link to send an email."

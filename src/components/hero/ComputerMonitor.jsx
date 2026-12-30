@@ -3,12 +3,14 @@ import { Box, Cyl, C, SW } from "./Primitives.jsx";
 import Spot from "./Spot.jsx";
 import { PottedPlant } from "./Details.jsx";
 import { ProjectScreen, SCREEN_W, SCREEN_H } from "../projects/ProjectScreens.jsx";
+import { projects } from "../../data/projects.js";
 import styles from "./WorkshopScene.module.css";
 
-const SLIDES = ["vmeetio", "arbee", "rbac", "recruitify", "stall", "khaati", "homeo", "payflow", "finova"];
+// Keep the monitor in sync with the showcase, including new projects.
+const SLIDES = projects.map((project) => project.preview);
 const PER_SLIDE = 5; // seconds each sketch stays on screen
 
-/** The workstation: wooden deck, desk, monitor cycling through the five interface sketches, and desk details. */
+/** The workstation: wooden deck, desk, monitor cycling through the project sketches, and desk details. */
 export default function ComputerMonitor({ onHover, href }) {
   const screen = leftPanel(6.6, 4.1, 1.9, 2.7, 1.72);
   const body = leftPanel(6.45, 4.1, 1.8, 3.0, 1.9);

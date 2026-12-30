@@ -55,7 +55,7 @@ export default function Experience() {
                   <ul role="list" className={styles.links}>
                     {e.contributions.map((c) => (
                       <li key={c.project}>
-                        <a href={`#project-${idFor(c.project)}`}>
+                        <a href={`#/work?project=${idFor(c.project)}`}>
                           <span>{c.label}</span>
                           <em>{c.project} ↗</em>
                         </a>
