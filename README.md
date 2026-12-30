@@ -36,8 +36,8 @@ next page, so the site still reads as one connected place.
 
 ## Résumé downloads
 
-- `public/assets/resume/Debarghya-Manna-Resume-ATS.pdf` — single-column, ATS-friendly layout with selectable text and standard headings.
-- `public/assets/resume/Debarghya-Manna-Resume-Website.pdf` — matching the website's warm-paper, ink, green, sky and orange theme.
+- `public/assets/resume/Resume_Debarghya_Manna.pdf` — single-column, ATS-friendly layout with selectable text and standard headings.
+- `public/assets/resume/Resume_Debarghya_Manna_Portfolio.pdf` — matching the website's warm-paper, ink, green, sky and orange theme.
 
 The default download uses the ATS file. The themed alternate is linked from the contact page and mobile menu; both paths are configured in `src/data/socialLinks.js`.
 

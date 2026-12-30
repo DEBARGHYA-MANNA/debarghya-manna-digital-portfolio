@@ -23,16 +23,16 @@ export const contact = {
   },
   resume: {
     label: "Résumé",
-    value: "ATS PDF · one page",
-    href: "/assets/resume/Debarghya-Manna-Resume-ATS.pdf",
-    filename: "Debarghya-Manna-Resume-ATS.pdf",
+    value: "resume PDF · single page",
+    href: "/assets/resume/Resume_Debarghya_Manna_Portfolio.pdf",
+    filename: "Resume_Debarghya_Manna_Portfolio.pdf",
     placeholder: false,
   },
   resumeThemed: {
     label: "Website résumé",
     value: "PDF · website theme",
-    href: "/assets/resume/Debarghya-Manna-Resume-Website.pdf",
-    filename: "Debarghya-Manna-Resume-Website.pdf",
+    href: "/assets/resume/Resume_Debarghya_Manna_Portfolio.pdf",
+    filename: "Resume_Debarghya_Manna_Portfolio.pdf",
     placeholder: false,
   },
 };
